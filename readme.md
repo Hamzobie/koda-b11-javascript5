@@ -16,7 +16,7 @@ pmax@{shape: rect, label: "max = arr[i]"}
 pmin@{shape: rect, label: "min = arr[i]"}
 laverage@{shape: rect, label: "average+=arr[i]"}
 paverage@{shape: rect, label: "average= average/arr.length"}
-out@{shape: lean-r, label: "Max, Min, Average"}
+out@{shape: lean-r, label: "max, min, average"}
 stp@{shape: framed-circle, label: stop}
 
 str--->in--->max--->min--->average--->i--->l1--true-->con--true-->pmax--->laverage
